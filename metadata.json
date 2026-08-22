@@ -1,0 +1,6 @@
+{
+  "name": "IF Check",
+  "description": "Sistema completo para criação, organização de turmas e alunos, geração de gabaritos e correção automática OMR de provas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
